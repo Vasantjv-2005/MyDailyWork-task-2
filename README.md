@@ -220,6 +220,12 @@ The application features a modern design system with:
 
 ## 🚀 Deployment
 
+## this is my .env
+PORT=5000
+MONGO_URI=mongodb://127.0.0.1:27017/jobBoard
+JWT_SECRET=0515e89725ec1782f41d41fb03a398aa70d6cde953aa2a480cf1451260c9eb42
+
+
 ### Frontend (Vercel)
 1. Connect your GitHub repository to Vercel
 2. Configure environment variables
